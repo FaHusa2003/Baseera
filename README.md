@@ -27,7 +27,7 @@
 - 🎬 **فيديو النموذج الأولي:** [شاهد على يوتيوب](https://youtu.be/-9yo4CYPnfI)
 - 📊 **العرض التقديمي:** [افتح على Google Drive](https://drive.google.com/file/d/1Rf76Vx_CRRwqguBZiD2JZA3OvoO8HZ1Z/view?usp=drivesdk)
 - 📝 **الاستبيان:** [شارك في الاستبيان](https://forms.gle/ozFCjQFf2BJgpktR6)
-<!-- - 🎥 **فيديو العرض النهائي:** [شاهد على يوتيوب](ضعي-الرابط-هنا) -->
+- 🎥 **فيديو العرض النهائي:** [شاهد على يوتيوب](https://youtu.be/yMJ4D1H0EO8?si=Yn9phGlfVmEaiCXU)
 
 
 ## فريق العمل
